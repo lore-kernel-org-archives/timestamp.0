@@ -1,84 +1,84 @@
-Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.128.53
+Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.221.54
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
-	t=1797190161;
-	b=4XqrQsKUkoEruYVekpKsVnJbpHCHrbTlTlOB1WghB0Fgnwrjsc/UE4OXxTOGxi4TwyZ1
-	 e5xpdOmLpGRTdPUntqzw0TDuULJkq4Ow39zm8RPNSHi2k1hDoGbPdwORXNrvhgSWH6h3t
-	 wF2Itrgz+xn+eyuTSWX84fblJ/qCHJ2S5gh09bMU0kMdNCKxEWsKgVeqWYO4gFcfHOrUv
-	 3ljm9EVtM+BCUCpOEoUn6jCGb7IEGYrLjE7swBASl9+nbKmCfjMShLpNERYKBGbLYQPuU
-	 39xpuLKxlGhLxxaAQYaNXlk/E1krAOI5i61XB7OvpP0yox6EngU8yR5riQhQzxUP04w==
+	t=1797190162;
+	b=xPtjM6MS0Qh22z5MyA0O6JF3BYjPgPtZvLd1+IJXgK+uBFm7FQJYk2Kv5sEOKliDxz7F
+	 B95cZYabG9HB12vWOnVMmsgmjuEjqRnguxiHYJ2XAldvEliDLT5Xv1ccsaa5fCzo6n/0W
+	 VwsKnR+tftL7ULs4yarWSywaQEMYG0s7X4GDxZ6/sk9UFw+3S/B/lZTpI01eg+m32lUw4
+	 jNWTaInA8aRD3juwJvot+M+wl2F9yBsKCB8xq5+MtY3tvMAsPKYSzP4yufRQsocYjAzbL
+	 TJBXTRPbrxj6KjriMdvc+ORHtoxPs+ioCmAdOja4DGzTcgZDDvgUS+vNyOjyIIDbXcw==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1797190161;
+	a=rsa-sha256; c=relaxed/relaxed; t=1797190162;
 	h=DMARC-Filter:Received:DKIM-Signature:X-Google-DKIM-Signature:
 	 X-Forwarded-Encrypted:X-Gm-Message-State:X-Gm-Gg:X-Received:Received:
 	 From:To:Cc:Subject:Date:Message-ID:X-Mailer:In-Reply-To:References:
 	 MIME-Version:Content-Transfer-Encoding;
-	bh=YyWLdIcm6k+KSxcUcKdIerq5UxCWjgyB4ywjwOHlQ/I=;
-	b=aav/SPpwdPwZPcKFN7nf+6Sn8AgrX5xx5lwVQp7WWCPR8Wd8NPYuCWAGH6XrSM5JsI+z
-	 UdZTMCPV/r6Tlmb8FcxsrIOjC4WSLRdFmn4jXZTVhUoPkHQH1s4NTeaCImIKXy5orMG1c
-	 IrSX076UsLK3ynO57wuJVn0UsdT5XhCMt4HuBoUsfJ+8ckq0T6FwgksP5XLVF1f4ALhc0
-	 oEME0C0czEs7Z4HMsKCwiPdP8DZ3IrvlNUJIka1D3b1jeRg/uKvYKdr2RqIRU0oRi6I3p
-	 aXoT5ZI2ywGJXO+xDZS+bIIBVrQEeXmeT3dlDlZ4tiG/h6EcFvLGc1nBz37xD3rGhvw==
+	bh=ixodGB5KRJa3C+NQmc7+u0YZeraAOObYlNXMiJcemk8=;
+	b=eALopyxxS9IiTa2Y3VRuCrLAlV7QRdJPlFwjNdGObC/F9H3rhckfH6/6nOP/oQ79G9od
+	 EW+UnVQSGLWb5t+7kr8h2wQAmjcpKM7hLWq89sfei5C8LpkaKB3n3xfF4zhTN1rCanhvf
+	 QK3Q99AhhNpcKMzeestEw5lhg4JRrIObws6Sv8TCK/bCvrWTOg5hRTuvhZcjoJoxC8TsA
+	 HK8F37Sre1z2k8WoGDvRACi1CY1gZUuT8UGSqpMgZpManikwc3T+McX5OOOkKGT19sCky
+	 nesdXEq3WG1zv6r3rF5VAwcqTLj8WuJ9Pqej3vs1HwibvzxnqvbCt4t6kK22vbCwzqg==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
 	dmarc=pass header.from=gmail.com;
 	spf=pass smtp.mailfrom=gmail.com;
-	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=rWuNsfnS;
-	arc=none smtp.remote-ip=209.85.128.53
-Received: from mail-wm1-f53.google.com (mail-wm1-f53.google.com [209.85.128.53])
+	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=is96uzwf;
+	arc=none smtp.remote-ip=209.85.221.54
+Received: from mail-wr1-f54.google.com (mail-wr1-f54.google.com [209.85.221.54])
 	(using TLSv1.3 with cipher TLS_AES_128_GCM_SHA256 (128/128 bits)
 	 key-exchange X25519 server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 58D1B606A32F
-	for <timestamp@lists.linux.dev>; Sun, 13 Dec 2026 19:29:20 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 58D1B606A32F
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 143A8606A32D
+	for <timestamp@lists.linux.dev>; Sun, 13 Dec 2026 19:29:21 +0000 (UTC)
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 143A8606A32D
 Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=gmail.com
 Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=gmail.com
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=rWuNsfnS
-Received: by mail-wm1-f53.google.com with SMTP id 5b1f17b1804b1-4bba60271d7so22443515e9.2
-        for <timestamp@lists.linux.dev>; Sun, 13 Dec 2026 11:29:20 -0800 (PST)
+	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=is96uzwf
+Received: by mail-wr1-f54.google.com with SMTP id ffacd0b85a97d-4ac08f4a0b2so1810339f8f.3
+        for <timestamp@lists.linux.dev>; Sun, 13 Dec 2026 11:29:21 -0800 (PST)
 DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=gmail.com; s=20260707; t=1797190159; x=1797794959; darn=lists.linux.dev;
+        d=gmail.com; s=20260707; t=1797190160; x=1797794960; darn=lists.linux.dev;
         h=content-transfer-encoding:mime-version:references:in-reply-to
          :message-id:date:subject:cc:to:from:from:to:cc:subject:date
          :message-id:reply-to:content-type;
-        bh=YyWLdIcm6k+KSxcUcKdIerq5UxCWjgyB4ywjwOHlQ/I=;
-        b=rWuNsfnSXqt2HD2rw7eVwQAVizEbptiuyNUPKcwEOzuj/eFGHL30UBWUpmrseU4COk
-         kue7G8HslNb+SuOsQdgvQzrb/0pgVVLes/3M8IrS9wc3sSlq97c4D70wRIK+njeMLb3y
-         Rj6F5rOxV8I8iaz6BDDaem07lA+V5PTHemg697eXToW0Fy03TWejgHQzZRlIfDnNWiX4
-         3uh8L6mtT0jxyJ3MR5bJOp0WpBtekTH19AgOk236lFygdwvENSXoA6n8oCR5kMFBrGEx
-         h2+Di65MAMe+WhpCDm3xlkaOpoa4bu8toHt6tHqdfbwz2K02EtGno24pznd4qRIIxH+y
-         sF6Q==
+        bh=ixodGB5KRJa3C+NQmc7+u0YZeraAOObYlNXMiJcemk8=;
+        b=is96uzwft2j89YjT9ruwbae/sG4TGcuW24/R9jZBL7AE0nJ+qztSUNcbhYGgQXsnlR
+         E7Qeb/8QqBETWmBA4ufSPLLf3IBl3x+ZFhFhufloeD2KPEh42O1BgNOd0oQ4CLLGuoo2
+         VDsasVUepvKySCXraDd+tEu0tw/SH5rKh23eyN8UXBqZpO6AVuiZkE0RLSzXxhQg9QME
+         CpsSTPG1V4XWc6+I0demOaiiwhx87LFEupdTxVQEW1UUGcB2ntq26/oVl1vjB+5ROniz
+         /gAGd8pXl0fp/JR5lgkB1in4E1MAzi/petuXXAvR80wPqcZ2vN8hLapUBRKLjA7DaZno
+         1PCw==
 X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=1e100.net; s=20260707; t=1797190159; x=1797794959;
+        d=1e100.net; s=20260707; t=1797190160; x=1797794960;
         h=content-transfer-encoding:mime-version:references:in-reply-to
          :message-id:date:subject:cc:to:from:x-gm-gg:x-gm-message-state:from
          :to:cc:subject:date:message-id:reply-to:content-type;
-        bh=YyWLdIcm6k+KSxcUcKdIerq5UxCWjgyB4ywjwOHlQ/I=;
-        b=UBg2AwozJVNAL5b/IhvoiioKiHYM7IIdLFahJUNchL2/bnYbZ6oY4ojpPFTQNnTGs6
-         LK/t8gh5KqpvlaT+tZXiKL9YHtJK4SbsadZpctnerkZUSAD+Wi4E2kdhR7wiYJieQjDN
-         icmazUqjy6G8s6H9eBe3m+dULmdg5ghvaDMWdvFAG020MvG+YTK5I3V3GnnLaJXYdsJv
-         at3DwMVVWeJKpTdV6koAgxWMJECBbFIj/p4obUhcsimaSLntk7/K7Bu9tjXYF+VmjTM2
-         o+slUVrrTM66oSaG4KU2Ni87wi45Ugr1VfmuaEcnJsZfwWNX19jKEEs1xAmOp7Ir/MTb
-         DndA==
-X-Forwarded-Encrypted: i=1; AL+hErHt4kQkhoxhsc9TRfYypd0I/ulfl0ePWIW9tETgMUZqyt3POWLrXIx0VNrOnv1c3lhvhrZC8wGHpSY=@lists.linux.dev
-X-Gm-Message-State: APuU4Z+hM880jmxIbqn+dP18DixZ3/47yo8TJNOy/nL3XBWCid6QD+Bn
-	lhAxwCMdFcnC9RHG86ebt+ghznVMn7xMcF4YlUR9wTbDZildc316emIc
-X-Gm-Gg: AZFdTZfTenEcCB4ubFZxlbJAe4UAFyb2SSM3xnslMctUK/E4nbj3ADfrngPVLZsjmGm
-	Onec9vyqCpJdNhzdWtszGr4y0KzOMcRyRBC53JyOiaN7lpfUkGE7Vzw0le2L2TaEavrLsOKFG9w
-	wTk2WfHczK/o1KZ/jqDT0pYQ5S9MmXBz33I0PS0XvLFIlPJvTVgkJ5QEyhwPHtqeD0Kd/AhlZj3
-	+1J87EY+xJybCxjJfMir5zyXWdRHa+xZahTAorKGNym79qlivyvAYYx0/fRby3r8GbEqmUw3IrS
-	WhDcSZWYgD9EwP0nn98RZ4PeNzx32zhTls3k25NI1N3Pwc2UmbdKBikfjAYbirBp3Oj2rls8nko
-	HOrLqa9GelglNJf4l39p3jeWRxc070GbUZ0Z5XsjChlrxdZ2ONciIyjJ61pFX+NzpCplRrAziaQ
-	ENOAiufDiz8GDvIpiwR0jYEeDvQmgAXpWoMmcuSsYvMXnRW36to4DayU0R23d81ORfn1X3FPTsH
-	L0EfYH+EoOdo8VhKBVTzhVFNS1fal3OlQomTceCSpli9EeCYSIrUfx+sUjxzYYjxhh2kyJqzNnV
-	hY+AJmdOhv79yLpiZYXli4pxDbTvEVQJHh13Vc/OeUHYNBWUXRpceQyr1SdxyfJD54E5cag0Y0H
-	X/DS6
-X-Received: by 2002:a05:600c:4e86:b0:4bd:8168:eda2 with SMTP id 5b1f17b1804b1-4bd8168ef91mr23557955e9.12.1797190158686;
-        Sun, 13 Dec 2026 11:29:18 -0800 (PST)
+        bh=ixodGB5KRJa3C+NQmc7+u0YZeraAOObYlNXMiJcemk8=;
+        b=mTy7/zJy+KcREn+XKPlP+qyXQzlhCJo6eiuTXfWrCA+D2l5mZfaF/akEusmfd4GLA5
+         c6K4R9SJB5rXxkTe5fysipIQ4xq0MGL/3KznzyJRTyvr7TkmWDaXuBQaJpXIL84InlcJ
+         pwF8Gf/U+6QjSRl/t4FveDzw4TGbcwmdhQ5B4O5pJiyXEYrQWcT+IAVVXarbKntx1wfK
+         GDIKbwCFZ93IsMt7capO56m8n0N+jgmt7rj0OrRt/UtPa01Xm2Gj33XspNWy224hU4l1
+         jYr+B+o/DU/6nkyAk/PE/TUaAko/P/I+WJc6/gjXD9K9eWMP0UYgWnxBx+abCbqbRcbd
+         7WVA==
+X-Forwarded-Encrypted: i=1; AL+hErFCoKwoQFqncDr05cCL81DM+NvEjSgyo5MXQcKCR/TcNLniej73E/InVGvXAr/1Nizj8QPnJtCg6pQ=@lists.linux.dev
+X-Gm-Message-State: AB4q+uFFeNswUG6Nf+K4tcJrlrsIRWqaukDI1N7G+ku7wCbfv4+GeNtW
+	zOfGrPBCIXMCCL/+w3qlVKHEaL5wXA6cYHab6nP/rbiQBEdn72NgvihT
+X-Gm-Gg: AZFdTZcL64Hyyh5hfFRWRHGIGz+op8jWttKC93S6ZVPab9RRb/jjU/Fy/pIe+tLVRyh
+	nbFh5u4tTROZWpN1ZXKvepjUA+IJpwA3GnfkbpWL2D77Ltz3amkK90rXsxBoVU7FR5SKxcc2fb6
+	A71tOYfU2TpHAOZX7uy2Tj9kPPgB85B3gt3cBQZGkH/R8IE9PL3Z9uQ4amJzF9leZbFMoy0YgDX
+	W8YOoIkpswTsBwa9mYGEwgQU7xAl9FkR43B/8vcWbnJArAToXh29P00S//EzW0WnWjaorythTBK
+	eArkOc1b/1Ucul15sTvI5hTanU+7qxRiPoZ2jm4BLIwHVVJFqSEq4+sqm+shYxYAdUjVvvM0jaF
+	dxo/vfX4tvfTJo+6LNBEKGmT5UDwhMjwgZk2I1BesWjLFhLsFa8bTXQ3E4fIdq0rTvuxcIJcJjL
+	SC9bJM3bVOAhn+41ZYVjbM0tWpSguLV+bS9iHCcR9m2V3p3SeZxdlkZZnoj7/R+/SdnvqjoQox5
+	l86nRycgw8VFAIS/PQSIWTX9IdY29KWPhqx7pm8zevAeKH9g9VmhypU6KFOgjL3jBX/1oE6gpeO
+	e9E+tHrLUMbFbd8JSfhtKwqezOMi5TllxnfFsamaPyW0mrloBg0tR25NQzJDqrGDj4O0V9HJ27O
+	5lRF/
+X-Received: by 2002:a05:6000:4513:b0:4a6:a5f0:be41 with SMTP id ffacd0b85a97d-4e55af82ff9mr3807667f8f.54.1797190160404;
+        Sun, 13 Dec 2026 11:29:20 -0800 (PST)
 Received: from localhost.localdomain (DSL212-235-35-45.bb.netvision.net.il. [212.235.35.45])
-        by smtp.gmail.com with ESMTPSA id ffacd0b85a97d-4e64d82f1a9sm4998180f8f.59.2026.12.13.11.29.17
+        by smtp.gmail.com with ESMTPSA id ffacd0b85a97d-4e64d82f1a9sm4998180f8f.59.2026.12.13.11.29.18
         (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
-        Sun, 13 Dec 2026 11:29:18 -0800 (PST)
+        Sun, 13 Dec 2026 11:29:20 -0800 (PST)
 From: Eli Gavril <eli.gavril@gmail.com>
 To: Dipen Patel <dipenp@nvidia.com>,
 	Linus Walleij <linusw@kernel.org>,
@@ -93,9 +93,9 @@ Cc: Thierry Reding <thierry.reding@kernel.org>,
 	linux-gpio@vger.kernel.org,
 	linux-tegra@vger.kernel.org,
 	Eli Gavril <eli.gavril@gmail.com>
-Subject: [PATCH 3/6] hte: tegra194: drop timestamps captured before a GPIO line is enabled
-Date: Sun, 13 Dec 2026 21:29:07 +0200
-Message-ID: <20261213192910.2934104-4-eli.gavril@gmail.com>
+Subject: [PATCH 4/6] gpiolib: cdev: keep HTE edge event seqnos across reconfiguration
+Date: Sun, 13 Dec 2026 21:29:08 +0200
+Message-ID: <20261213192910.2934104-5-eli.gavril@gmail.com>
 X-Mailer: git-send-email 2.43.0
 In-Reply-To: <20261213192910.2934104-1-eli.gavril@gmail.com>
 References: <20261213192910.2934104-1-eli.gavril@gmail.com>
@@ -110,95 +110,92 @@ Precedence: list
 MIME-Version: 1.0
 Content-Transfer-Encoding: 8bit
 
-Enabling or disabling timestamping of a GPIO line can make the GTE
-capture a timestamp although the line did not change. The consumer
-can see it as an edge, possibly after the line has been requested again.
+Reconfiguring the edge detection of a line that uses HTE timestamps
+silently drops events: if the line's seqno is N, up to N - 1 events
+are lost and seqno N can be repeated.
 
-Drop these timestamps. From the start of a disable until the line is
-enabled again, drop all of its timestamps; after an enable, drop those
-captured until just after it has taken effect. When a line is released,
-also wait for any running GTE interrupt handler to finish, so that it
-cannot deliver a timestamp it accepted before the disable.
+HTE numbers the timestamps of each request from 1, and process_hw_ts()
+drops events numbered below the line's seqno. Reconfiguring the edge
+detection requests HTE again, which restarts the numbering at 1.
 
-Fixes: 09574cca6ad6 ("hte: Add Tegra194 HTE kernel provider")
+Continue the numbering from the line's seqno instead.
+
+On Tegra this also delivers the spurious timestamps that "hte: stop
+delivering timestamps before releasing a line" and "hte: tegra194: drop
+timestamps captured before a GPIO line is enabled" remove, so those
+patches must be applied first.
+
+Fixes: 2068339a6c35 ("gpiolib: cdev: Add hardware timestamp clock type")
 Signed-off-by: Eli Gavril <eli.gavril@gmail.com>
 ---
- drivers/hte/hte-tegra194.c | 30 ++++++++++++++++++++++++++++--
- 1 file changed, 28 insertions(+), 2 deletions(-)
+ drivers/gpio/gpiolib-cdev.c | 17 +++++++++++++----
+ 1 file changed, 13 insertions(+), 4 deletions(-)
 
-diff --git a/drivers/hte/hte-tegra194.c b/drivers/hte/hte-tegra194.c
-index dea5f9e79005..d77588851cba 100644
---- a/drivers/hte/hte-tegra194.c
-+++ b/drivers/hte/hte-tegra194.c
-@@ -17,6 +17,7 @@
- #include <linux/uaccess.h>
- #include <linux/gpio/driver.h>
- #include <linux/gpio/consumer.h>
-+#include <clocksource/arm_arch_timer.h>
- 
- #define HTE_SUSPEND	0
- 
-@@ -114,6 +115,7 @@ struct tegra_hte_line_mapped {
- struct tegra_hte_line_data {
- 	unsigned long flags;
- 	void *data;
-+	u64 en_tsc;
+diff --git a/drivers/gpio/gpiolib-cdev.c b/drivers/gpio/gpiolib-cdev.c
+index efaa6244241d..74be03cc3f01 100644
+--- a/drivers/gpio/gpiolib-cdev.c
++++ b/drivers/gpio/gpiolib-cdev.c
+@@ -416,6 +416,7 @@ static int linehandle_create(struct gpio_device *gdev, void __user *ip)
+  * @raw_level: the line level at the time of event
+  * @total_discard_seq: the running counter of the discarded events
+  * @last_seqno: the last sequence number before debounce period expires
++ * @hte_seqno_base: @line_seqno when HTE was last requested for the line
+  */
+ struct line {
+ 	struct gpio_desc *desc;
+@@ -481,6 +482,11 @@ struct line {
+ 	 * last sequence number before debounce period expires.
+ 	 */
+ 	u32 last_seqno;
++	/*
++	 * HTE numbers the timestamps of each request from 1; adding their
++	 * numbers to this keeps line_seqno increasing across reconfigurations.
++	 */
++	u32 hte_seqno_base;
+ #endif /* CONFIG_HTE */
  };
  
- struct tegra_hte_data {
-@@ -609,7 +611,23 @@ static int tegra_hte_en_dis_common(struct hte_chip *chip, u32 line_id, bool en)
- 		val = val | (1 << line_bit);
- 	else
- 		val = val & (~(1 << line_bit));
-+	/*
-+	 * Writing to the enable register can make the GTE capture a timestamp
-+	 * for the line. tegra_hte_read_fifo() drops timestamps <= en_tsc, so
-+	 * U64_MAX drops all of them until an enable sets the cutoff below.
-+	 */
-+	if (gs->line_data)
-+		WRITE_ONCE(gs->line_data[line_id].en_tsc, U64_MAX);
- 	tegra_hte_writel(gs, reg, val);
-+	if (en && gs->line_data) {
-+		/*
-+		 * Flush the write to the GTE, then take the cutoff from the
-+		 * system counter, which the GTE timestamps with.
-+		 */
-+		tegra_hte_readl(gs, reg);
-+		WRITE_ONCE(gs->line_data[line_id].en_tsc,
-+			   arch_timer_read_counter());
-+	}
+@@ -675,26 +681,28 @@ static enum hte_return process_hw_ts(struct hte_ts_data *ts, void *p)
+ 	struct line *line;
+ 	struct linereq *lr;
+ 	int diff_seqno = 0;
++	u64 seqno;
  
- 	spin_unlock(&gs->sl[slice].s_lock);
+ 	if (!ts || !p)
+ 		return HTE_CB_HANDLED;
  
-@@ -687,7 +705,12 @@ static int tegra_hte_release(struct hte_chip *chip, struct hte_ts_desc *desc,
- 		gs->line_data[line_id].flags = 0;
- 	}
+ 	line = p;
++	seqno = line->hte_seqno_base + ts->seq;
+ 	line->timestamp_ns = ts->tsc;
+ 	line->raw_level = ts->raw_level;
+ 	lr = line->req;
  
--	return tegra_hte_en_dis_common(chip, line_id, false);
-+	ret = tegra_hte_en_dis_common(chip, line_id, false);
-+	/* wait for a handler that accepted a timestamp before the disable */
-+	if (!ret)
-+		synchronize_irq(gs->hte_irq);
-+
-+	return ret;
- }
+ 	if (READ_ONCE(line->sw_debounced)) {
+ 		line->total_discard_seq++;
+-		line->last_seqno = ts->seq;
++		line->last_seqno = seqno;
+ 		mod_delayed_work(system_percpu_wq, &line->work,
+ 		  usecs_to_jiffies(READ_ONCE(line->desc->debounce_period_us)));
+ 	} else {
+-		if (unlikely(ts->seq < line->line_seqno))
++		if (unlikely(seqno < line->line_seqno))
+ 			return HTE_CB_HANDLED;
  
- static int tegra_hte_clk_src_info(struct hte_chip *chip,
-@@ -742,10 +765,13 @@ static void tegra_hte_read_fifo(struct tegra_hte_soc *gs)
- 		while (acv) {
- 			bit_index = __builtin_ctz(acv);
- 			line_id = bit_index + (slice << 5);
-+			acv &= ~BIT(bit_index);
-+			if (gs->line_data &&
-+			    tsc <= READ_ONCE(gs->line_data[line_id].en_tsc))
-+				continue;
- 			el.tsc = tsc << tsc_ns_shift;
- 			el.raw_level = tegra_hte_get_level(gs, line_id);
- 			hte_push_ts_ns(gs->chip, line_id, &el);
--			acv &= ~BIT(bit_index);
- 		}
- 		tegra_hte_writel(gs, HTE_TECMD, HTE_TECMD_CMD_POP);
- 	}
+-		diff_seqno = ts->seq - line->line_seqno;
+-		line->line_seqno = ts->seq;
++		diff_seqno = seqno - line->line_seqno;
++		line->line_seqno = seqno;
+ 		if (lr->num_lines != 1)
+ 			line->req_seqno = atomic_add_return(diff_seqno,
+ 							    &lr->seqno);
+@@ -721,6 +729,7 @@ static int hte_edge_setup(struct line *line, u64 eflags)
+ 				 HTE_FALLING_EDGE_TS;
+ 
+ 	line->total_discard_seq = 0;
++	line->hte_seqno_base = line->line_seqno;
+ 
+ 	hte_init_line_attr(hdesc, desc_to_gpio(line->desc), flags, NULL,
+ 			   line->desc);
 -- 
 2.43.0
 
