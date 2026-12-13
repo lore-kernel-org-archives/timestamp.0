@@ -1,100 +1,101 @@
-Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.214.176
+Authentication-Results: smtp.subspace.kernel.org; arc=none smtp.remote-ip=209.85.128.52
 ARC-Seal: i=1; d=subspace.kernel.org; s=arc20261015; a=rsa-sha256; cv=none;
-	t=1796194096;
-	b=hIom+fRhH7ZubYrpSlqjquAJQHNztsFZ3jaAHd6Hw68Mefc/p9GWZcUXSrjEIeJbjeDo
-	 RYcKSIbW7mrwWJ5wQAaJP0EGcoJZBbzvImK2WACUQTOsUEqi/Rgf1Q1Wp7AqOqk8Zlk5w
-	 t3DmvraWrMYSe0arufs1PjzWboaalwmBkMnEEyN814Ad0AZUKsA3ZU0FMkeIVQiEgpvPB
-	 jppK2eR+mWl8vMlXH9N2NEXw2HmyPZKhDs+ODqvL14Yo1j5ZTBbSzOkrFrGcRfR+3VE2Y
-	 a1sHGrYqeRJPlIk+yJMvLiNfbBFUGGcb00qsjNh0IrEwmiWBTyLhz1xAdrRaN7mUfcA==
+	t=1797190156;
+	b=vtc3tely8J5G1t/g8LIo+0uZknmFRP2jcEtPCk23Aiix0XELKnP/tVr7qAJjryjAuxFq
+	 pHTTTX7Fp0iGbAdITt5b0n4nj6YtchoGRanChlFnetnv2p7Ypzf6tMcUMZh27W0adyoZZ
+	 4ww3tZg+tum1it9ifxvNEfA5WJYeIcBII7RAOBWo7wxNL+sdnVC63BVZKWXHtCM8Yn5a3
+	 HpQYjgwzzUjNvjtsiZOtwAHzC4OktrV32NlOGZu45uKplL/7sNKqgSxGKK7OPJhOQC2Rg
+	 ZmVQGtz18IAZNnzGrsaAxQBceUH8EhkZT6mkc39bn8jTjxS8F5k7l0TWFhoAFuhuyRw==
 ARC-Message-Signature: i=1; d=subspace.kernel.org; s=arc20261015;
-	a=rsa-sha256; c=relaxed/relaxed; t=1796194096;
+	a=rsa-sha256; c=relaxed/relaxed; t=1797190156;
 	h=DMARC-Filter:Received:DKIM-Signature:X-Google-DKIM-Signature:
 	 X-Forwarded-Encrypted:X-Gm-Message-State:X-Gm-Gg:X-Received:Received:
-	 Date:From:To:Cc:Subject:Message-ID:References:MIME-Version:
-	 Content-Type:Content-Disposition:In-Reply-To;
-	bh=yDx5kH5j9qhEFwfa/gi5n5ctU2q0r8PFjHtH+4Xk8wM=;
-	b=se9nYxDN7W3cfai19K9AOs91PUGi/avtYzUU2df5GYeanab8UZZEk8bbyiAbO5KYevw0
-	 T6oFqM1pz7I2ORT7qXTqdcfWe/xkqJTH7MY1MlayvPiwf7eCn1GD5Zb7V+9Hbdg/+VzvH
-	 2RdkJ5VUlBbTZxlRYTEJIdhnXR+5lRr3vnf7wA3oogGTTrnYKTYqWebKGb51TnWKKoHl6
-	 9bzLTAncLeELHV6BuC+KIjdN0trEmurTmxmKEDeYyTkHrNSHoI9Hei/r/sdBWwp9Kmu6X
-	 422TAWFtcsVLq7sLqXwZlJxxlocbLfSww5tYz87yn/GQSm/UqOFTnfsu86yJh1t+RtQ==
+	 From:To:Cc:Subject:Date:Message-ID:X-Mailer:MIME-Version:
+	 Content-Transfer-Encoding;
+	bh=s9D/qvaPgFtPnGcfQ874XZhnzQWdsBnoIGscNj06RkU=;
+	b=ZLgvCRJUGlyzu9HUvfUgQUBGcwcnOsG+Gq6MSWKQdUk1XQGGjzXAJmLxhz4n/y4ofsOv
+	 WxwQxdCe85L0+GTLpqNwk0hVxPOKeF4dCHv8m9cv7rH2/b4q0mkxSB4WveGMCPD/oCiFE
+	 fpiVv4axa5SURkyeU94uER94w9Fa1TX4iFdCgoFXVldNt/YpnPEoLtxnT0YDZL1nUlUd/
+	 N+Sp5EgdqTNT5ARy/tMaJ31k9fJUk+q3/WFGpIPRLj2PcDhxy5Uxd8TEIR5neCKzICgRe
+	 4W22PEmW7wlIDUaLJVqtGBtXdONkLp0yPYbIVMEGl7as+y64KiGYIxheN3GZE8jTUwA==
 ARC-Authentication-Results: i=1; smtp.subspace.kernel.org; 
 	dmarc=pass header.from=gmail.com;
 	spf=pass smtp.mailfrom=gmail.com;
-	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b="lg/osnxy";
-	arc=none smtp.remote-ip=209.85.214.176
-Received: from mail-pl1-f176.google.com (mail-pl1-f176.google.com [209.85.214.176])
+	dkim=pass header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=OBGJNP+i;
+	arc=none smtp.remote-ip=209.85.128.52
+Received: from mail-wm1-f52.google.com (mail-wm1-f52.google.com [209.85.128.52])
 	(using TLSv1.3 with cipher TLS_AES_128_GCM_SHA256 (128/128 bits)
 	 key-exchange X25519 server-signature ECDSA (prime256v1) server-digest SHA256)
 	(No client certificate requested)
-	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 3586E606A323
-	for <timestamp@lists.linux.dev>; Wed,  2 Dec 2026 06:48:16 +0000 (UTC)
-DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 3586E606A323
+	by smtp.subspace.kernel.org (Postfix) with ESMTPS id 9FE37606A327
+	for <timestamp@lists.linux.dev>; Sun, 13 Dec 2026 19:29:15 +0000 (UTC)
+DMARC-Filter: OpenDMARC Filter v1.4.2 smtp.subspace.kernel.org 9FE37606A327
 Authentication-Results: smtp.subspace.kernel.org; dmarc=pass (p=none dis=none) header.from=gmail.com
 Authentication-Results: smtp.subspace.kernel.org; spf=pass smtp.mailfrom=gmail.com
 Authentication-Results: smtp.subspace.kernel.org;
-	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=lg/osnxy
-Received: by mail-pl1-f176.google.com with SMTP id d9443c01a7336-2f01f296937so94942205ad.3
-        for <timestamp@lists.linux.dev>; Tue, 01 Dec 2026 22:48:16 -0800 (PST)
+	dkim=pass (2048-bit key) header.d=gmail.com header.i=@gmail.com header.a=rsa-sha256 header.s=20260707 header.b=OBGJNP+i
+Received: by mail-wm1-f52.google.com with SMTP id 5b1f17b1804b1-4bd81927addso1975915e9.2
+        for <timestamp@lists.linux.dev>; Sun, 13 Dec 2026 11:29:15 -0800 (PST)
 DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=gmail.com; s=20260707; t=1796194095; x=1796798895; darn=lists.linux.dev;
-        h=in-reply-to:content-disposition:content-type:mime-version
-         :references:message-id:subject:cc:to:from:date:from:to:cc:subject
-         :date:message-id:reply-to:content-type;
-        bh=yDx5kH5j9qhEFwfa/gi5n5ctU2q0r8PFjHtH+4Xk8wM=;
-        b=lg/osnxy3lVvcExgjT3g88gQy549OhcMWX1iH3z2XiWPzY1IZeG+cr1odEmiGnypDw
-         HPS91tFNsi9JwLaIJVyMha8ToWk3CWG8kKKIK/1vgX4QWO0IG6rb753cVwA82RytDBkH
-         V0N8+q+2kFpJwcbInfVyhQuXV6rwqTzT7ULmK5Yi9q8d+my67wHR0BrhCF3pDYGJPl+G
-         T4tLj5+s/ygyMpt7YtIiBEe9xFnx3X1+9di14HBUI6Ga423rck33t+rgVMnFeq0Zyd56
-         nUFJradYK3dhGuIB1md5D0rg7rXK4if3zV/xNfr7qFea+SiNWYnbB0Y7EKiFL53zAacD
-         bCfw==
+        d=gmail.com; s=20260707; t=1797190154; x=1797794954; darn=lists.linux.dev;
+        h=content-transfer-encoding:mime-version:message-id:date:subject:cc
+         :to:from:from:to:cc:subject:date:message-id:reply-to:content-type;
+        bh=s9D/qvaPgFtPnGcfQ874XZhnzQWdsBnoIGscNj06RkU=;
+        b=OBGJNP+iCzgRH2C24c9PKd3CBDM2zbawmUs+ZVT2o4gsppIG5XmSIt/LhK3yqkvVu7
+         CaK2Eakc51P7PAR/YW0F6TIZV5uTU2Z0CcRgGVERN0ntSsKNB4UwExms1dT7EgZ8wRJU
+         z2ywYKAVntW1k3MuxluP1MBGOisDyJkh9KFGXQ0n7Nrnup7nUoOinK7lV8ZYpZR++dzG
+         m8zhAWA77MV3w9crS3Ut4haOjgxyRm9UKaSJ9sWue8XVQVXdpmZvrJgDAQD+x2StL9mx
+         tkneko1iFicjFU2/uRNX0jB3NBWYOqybnCreksPCaUoMm7ab6Si9TfI72u4a1J4XuUff
+         u1Rw==
 X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
-        d=1e100.net; s=20260707; t=1796194095; x=1796798895;
-        h=in-reply-to:content-disposition:content-type:mime-version
-         :references:message-id:subject:cc:to:from:date:x-gm-gg
-         :x-gm-message-state:from:to:cc:subject:date:message-id:reply-to
-         :content-type;
-        bh=yDx5kH5j9qhEFwfa/gi5n5ctU2q0r8PFjHtH+4Xk8wM=;
-        b=UTxX+vj8EjEtIUZP/ekzbLhQNDx/xxwokUWkD0pdJ9q7ne/UgVYuGlQpcW+m6syrTQ
-         GJIHuqR5rUaULep0kCDhGiyNQf+oemDRhhDO74y0RHWyPipQLWqy8fEKv9THifQVZZTP
-         /lRlvYJODfRElXlXCqIhtzoMZCTs8261HATwS5Mz39bqKgFUTtTw0iPzf/AL0anlNH7C
-         BQ4NJlG0uegAqDvQqCnlZMdv58pdFNEFLniRxoKcp3+AUx968ylcYS/GUyMji2hiK6qt
-         lOrO1BNKFBA2e+tZznZbaPMx9/iAGgciIWqGo+15B5hpuqzNbOuPGOc14HhSWvAklIj8
-         PLxw==
-X-Forwarded-Encrypted: i=1; AL+hErFjpTmlGAQEGvPjq1XRNhkVMU7Qjv8+QBZ8Pxnb0kgc9pRSx8eaI/EUrOXfhNKY7qRDc+s0u48BOGs=@lists.linux.dev
-X-Gm-Message-State: APuU4Z+SjDh+UzQe7QZ3B9HUItjI5jHgSuXbBve6QSIyrEw2z0dqlha/
-	trt3qlSEWUQ7svh2CmRSGRJsVPKU5MBmu9kaOFW0n9oH6llwXW9h1lY7
-X-Gm-Gg: AZFdTZeBJX0XNXX016FyLfl32J7aVBHhEMNU6db9FzXc8Dq1l4GitoZTIAcCQ0WGymV
-	MJPDF7zQdGNAWiBUdPkPAG2T64LMWxN4REK8cyGrYMHDwvUxykdibBN8OT5GEl5o0CcZC8lwm8e
-	miKbhUPm1MGHRAOUCuq/nBiAtEtvUkfM99w/OEgSxVStvqARSyDa6n9FvghdPGIdigM7A1M7c/2
-	togNErXcA/BRoO0jq8ksaIU5rPbczSRSErB2+zT/ogNG+YB24HqNKVSoVoW/up49PAXrH6iSDOC
-	AoUJH2ux7OtXCaJGXXFAAjqpmPH4JPvyP8o2kq1K6OsGvCsJAwNsp4RIaR0UrMwJWnw5xQ+4JdF
-	pXNTwv2ZIWSRQF+GifoCbneHa1B5eOWpstHT4hAmsbGTwI711SHE7gEkEKyNDjZFn9tKqoBtcaQ
-	YqdaCzEnYJTbd+DV38btuZB1R4U2zPhw9JQ8mVpSj788wjyFxslyMiJzzeMi/cS8BURxr4cl2EO
-	oR5SJzyBV0YZDOos1ruUnsJ54zO/IdMwtwk/1A1hxYzbZ4xPomWzmAx78zFVI2GgUDY5G5G93Pl
-	/bEVdHQORnYuYqam33ZusQ==
-X-Received: by 2002:a17:902:ec81:b0:2f0:44b2:648a with SMTP id d9443c01a7336-2f161981dcemr59540625ad.42.1796194095373;
-        Tue, 01 Dec 2026 22:48:15 -0800 (PST)
-Received: from rigel ([203.206.255.89])
-        by smtp.gmail.com with ESMTPSA id d9443c01a7336-2f03f0c42a6sm197624585ad.23.2026.12.01.22.48.09
+        d=1e100.net; s=20260707; t=1797190154; x=1797794954;
+        h=content-transfer-encoding:mime-version:message-id:date:subject:cc
+         :to:from:x-gm-gg:x-gm-message-state:from:to:cc:subject:date
+         :message-id:reply-to:content-type;
+        bh=s9D/qvaPgFtPnGcfQ874XZhnzQWdsBnoIGscNj06RkU=;
+        b=SpWJ6brblbMky4SnR76NYkGeE/c9TI1BEr/LAE/rc2p2PmJ40g1k8hqtp+CyFWza32
+         k58u6o14JyicwvdFy/+NJ329b+Wx7kRVbpzLExeO4eAvLHHoA+HsWjjqzdtg/tmysNPX
+         UmySl/ZdOPIZI/4I9GNLnj6iHsq9PgCB9qelwlTE65azctTLzj/AZ2wTjR6OdloizHrP
+         GVMA3wmTnLjck5Wh5miWhvl4IG8wL31oJhxs9lRMCrooN/hyLe3IpPGGjo7eD2cIQn3W
+         cK137nSFopsCp+xDsc8x8iOQqOjdRD0w2TaZ7+1+cQwXaJ9cTT+iwJNCrNIoEZe01C90
+         Oxaw==
+X-Forwarded-Encrypted: i=1; AL+hErECHznA8I4dhScWRcVXPxAGpZ04YT6ZL4shfFkcgPzOfTvgsfz0huf0fF71snG/QldzuMpxRaLHXAs=@lists.linux.dev
+X-Gm-Message-State: APuU4Z+uSrugBCCRcHQchCYuFg5+Ca/l1zvAjxBBBkMcogygJhf3jzZX
+	pWWjnGELd0kx1NSg/UwS9cWJAerKaNd4al1NyxY3JWSRaum8QGcIGMjh
+X-Gm-Gg: AZFdTZeKmF8k8TCkhDPiQsec9OP3nXAEBWXcQiViQuWDah5KeA4HJMsCQ2lyeVGiq07
+	3dnjShP7X38lFJC0Sqyp5FdjB1iDJnEqZoKZ3cX7Wd9tYbjHTOfjZGbMhKWHeLVFNQSHUGpWYEv
+	FmS3BQ6NNtZ5p5oOMQKYL5SFv7yti0m49hzI+AUgy95aQp/MAdvkcvf76LbHDJABAZK1dDv4ZWe
+	19kWZ3iLkT1ce6eX8nYBvBwM1YbIkF8OFUeezj9z0WhU3G+RIcPZtYSkKG+M7fnGpROCWnRXuv/
+	4zCIRzg2Qhe14fgIx0bKKl1FNIbNHz5WbU81Wdr8WfHMyHfV8omUnp5SVMQbup/s0tprzkPfNrG
+	n16fgpQZhtCIDWueklPZbhXzumDa+MwCfgA4Y/y+j4yr2eIFEPcBUSqYH0wMwyBf5J+6Yg+BOuH
+	FQ3ofjlTg93sMwLcW/Y/T13iwCDCDzNOu9rruo9LFzCPJzYyRoSlPrZUGvsRODrrEQz23tqAArW
+	oWCcfKrC81Hib6gFYwCcvF7+Y6z74ThHN43I/0m9TFz0OrpH0YE2ezr0XUb0MpEV4ccPtgZTAh2
+	F4q8JVFEqzmaX+JCiSgMzWb84llLbxEEosuMKTFWpRS3HXSj2qJJ4qQX634GiiHVRtHBfJH3c6c
+	wFZc5Dw==
+X-Received: by 2002:a05:600c:c173:b0:4bb:e7e2:ad1b with SMTP id 5b1f17b1804b1-4bc34d3e59cmr83291805e9.6.1797190153883;
+        Sun, 13 Dec 2026 11:29:13 -0800 (PST)
+Received: from localhost.localdomain (DSL212-235-35-45.bb.netvision.net.il. [212.235.35.45])
+        by smtp.gmail.com with ESMTPSA id ffacd0b85a97d-4e64d82f1a9sm4998180f8f.59.2026.12.13.11.29.12
         (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
-        Tue, 01 Dec 2026 22:48:14 -0800 (PST)
-Date: Wed, 2 Dec 2026 14:48:01 +0800
-From: Kent Gibson <warthog618@gmail.com>
-To: Eli Gavril <eli.gavril@gmail.com>
-Cc: Dipen Patel <dipenp@nvidia.com>, Linus Walleij <linusw@kernel.org>,
-	Bartosz Golaszewski <brgl@kernel.org>,
-	Thierry Reding <thierry.reding@kernel.org>,
+        Sun, 13 Dec 2026 11:29:13 -0800 (PST)
+From: Eli Gavril <eli.gavril@gmail.com>
+To: Dipen Patel <dipenp@nvidia.com>,
+	Linus Walleij <linusw@kernel.org>,
+	Bartosz Golaszewski <brgl@kernel.org>
+Cc: Thierry Reding <thierry.reding@kernel.org>,
 	Jonathan Hunter <jonathanh@nvidia.com>,
-	Jonathan Corbet <corbet@lwn.net>,
-	Shuah Khan <skhan@linuxfoundation.org>,
-	Randy Dunlap <rdunlap@infradead.org>, timestamp@lists.linux.dev,
-	linux-gpio@vger.kernel.org, linux-tegra@vger.kernel.org,
-	linux-doc@vger.kernel.org, linux-api@vger.kernel.org
-Subject: Re: [PATCH 0/3] hte, gpio: HTE timestamps in CLOCK_REALTIME on
- NVIDIA Tegra
-Message-ID: <20261202064801.GA25224@rigel>
-References: <20261130142435.1292201-1-eli.gavril@gmail.com>
+	Kent Gibson <warthog618@gmail.com>,
+	Andy Shevchenko <andy.shevchenko@gmail.com>,
+	Josh Lafleur <josh.lafleur@outlook.com>,
+	Alon Bar-Lev <alon.barlev@gmail.com>,
+	timestamp@lists.linux.dev,
+	linux-gpio@vger.kernel.org,
+	linux-tegra@vger.kernel.org,
+	Eli Gavril <eli.gavril@gmail.com>
+Subject: [PATCH 0/6] hte, gpio: fix HTE line release and reconfiguration on Tegra
+Date: Sun, 13 Dec 2026 21:29:04 +0200
+Message-ID: <20261213192910.2934104-1-eli.gavril@gmail.com>
+X-Mailer: git-send-email 2.43.0
 X-Mailing-List: timestamp@lists.linux.dev
 List-Id: <timestamp.lists.linux.dev>
 List-Post: <mailto:timestamp@lists.linux.dev>
@@ -104,39 +105,71 @@ List-Unsubscribe: <mailto:timestamp+unsubscribe@lists.linux.dev>
 List-Owner: <mailto:timestamp+owner@lists.linux.dev>
 Precedence: list
 MIME-Version: 1.0
-Content-Type: text/plain; charset=us-ascii
-Content-Disposition: inline
-In-Reply-To: <20261130142435.1292201-1-eli.gavril@gmail.com>
+Content-Transfer-Encoding: 8bit
 
-On Mon, Nov 30, 2026 at 04:24:32PM +0200, Eli Gavril wrote:
-> HTE supports the NVIDIA Tegra Generic Timestamping Engine (GTE), but
-> only in the GTE's own counter time, not in CLOCK_REALTIME, so it cannot
-> be used as is to timestamp a GNSS PPS. NVIDIA instead uses its
-> out-of-tree nvpps driver [1], which reads the GTE through HTE but
-> reports through its own character device rather than the GPIO API. This
-> series adds CLOCK_REALTIME timestamps to HTE and the GPIO API.
-> 
-> Patch 1 adds a CLOCK_REALTIME-correlated time to struct hte_ts_data,
-> patch 2 fills it in the Tegra194 GTE driver, and patch 3 returns it when
-> user space requests HTE and REALTIME together, which is rejected today.
-> If a separate flag is preferred over combining the two, I can change it.
-> 
+These fixes came out of testing the HTE CLOCK_REALTIME series [1] on a
+Jetson Orin NX. That series depends on them, but they stand on their
+own.
 
-Using a combination of the two flags seems appropriate.  A separate flag
-would be more confusing.
+Patch 1 releases the HTE line when its request fails; today the line
+stays unusable.
 
-A couple of nits:
+Patches 2, 3 and 6 stop timestamps from reaching a consumer after its
+line is released or before it is enabled. Enabling or disabling a GPIO
+line in the Tegra GTE can capture a timestamp of its own, which today
+can show up as an edge that never happened. And once a request is
+closed after its GPIO controller was unbound, the next edge calls into
+freed memory.
 
-I would prefer if the HTE consumer (gpiolib-cdev here) could confirm that
-the HTE provider supports realtime so a request would return EOPNOTSUPP
-if not, rather than using time 0 in edge events for that purpose.
+Patch 2 also fixes the crash Josh Lafleur reported in [2], where a line
+is released while its secondary callback's work is still queued. Like
+his patch, it stops timestamps once the release starts; it also flushes
+the work whatever HTE_TS_QUEUE_WK says, even when the release fails.
 
-Similarly, it would be preferable for the HTE provider to only populate
-realtime_ns when requested by the consumer, so as not to waste time for
-consumers that do not require it.
+Patch 4 keeps gpiolib-cdev's seqnos across a reconfiguration, which
+today silently drops events; it depends on patches 2 and 3. Patch 5
+stops the Tegra GPIO driver from reusing the trigger bits of an earlier
+interrupt request.
 
-Both of those could be achieved by adding a capability request mechanism
-to the HTE API.
+A failed release is still terminal for the line, and the unbind case is
+made safe, not recoverable.
 
-Cheers,
-Kent.
+Tested on a Jetson Orin NX (Tegra234) with a 1 Hz PPS, on 6.18 with the
+patches backported, with v2 of [1] and without it. Every event had the
+right polarity and a consecutive seqno, also across reconfigurations,
+and none was captured before its request was enabled or delivered after
+its release, also after a GPIO controller unbind under KASAN. With
+patch 3's filter switched off by a test-only switch, spurious events
+reached user space; with its wait in the release switched off and a
+delay added to widen the race, stale ones did, but not with the wait on.
+
+Not tested: suspend and resume, Tegra194 and Tegra264, the LIC GTE,
+debounced HTE lines, requests of more than one line.
+
+The code and messages were drafted with an LLM coding assistant (Claude
+Code, model Claude Opus 5.5) and reviewed with two further models
+(Claude Fable 5.2, and GPT-6.3 Astra in GitHub Copilot CLI); I reviewed
+and tested all of it.
+
+[1] https://lore.kernel.org/r/20261130142435.1292201-1-eli.gavril@gmail.com
+[2] https://lore.kernel.org/r/20260930-hte-crash-v1-1-baf61530800a@outlook.com
+
+Eli Gavril (6):
+  gpiolib: cdev: release the HTE line when its request fails
+  hte: stop delivering timestamps before releasing a line
+  hte: tegra194: drop timestamps captured before a GPIO line is enabled
+  gpiolib: cdev: keep HTE edge event seqnos across reconfiguration
+  gpio: tegra186: clear the trigger bits before enabling timestamping
+  hte: tegra194: stop GTE capture before disabling GPIO timestamping
+
+ drivers/gpio/gpio-tegra186.c |  5 +++++
+ drivers/gpio/gpiolib-cdev.c  | 25 ++++++++++++++++------
+ drivers/hte/hte-tegra194.c   | 40 +++++++++++++++++++++++++++++-------
+ drivers/hte/hte.c            | 18 ++++++++++------
+ 4 files changed, 69 insertions(+), 19 deletions(-)
+
+
+base-commit: 09a36f3815fa2b8b490d085bd52abe1817fe9b25
+-- 
+2.43.0
+
